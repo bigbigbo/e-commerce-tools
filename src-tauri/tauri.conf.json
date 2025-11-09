@@ -12,9 +12,11 @@
   "app": {
     "windows": [
       {
-        "title": "e-commerce-tools",
-        "width": 800,
-        "height": 600,
+        "title": "电商工具箱",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 600,
         "resizable": true,
         "fullscreen": false
       }
